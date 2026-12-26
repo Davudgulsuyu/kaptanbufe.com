@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Kapatan Büfe - Taş fırından çıkan pizzalar, doyurucu burgerler ve hızlı teslimat."
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+      integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Kapatan Büfe | Lezzet Dolu Adres</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <!--! baslık bölümü başlangıç  -->
+    <header class="header">
+      <a href="#home" class="logo" aria-label="Kapatan Büfe anasayfa">
+        <img src="images/logo.png" alt="Kapatan Büfe logosu" />
+      </a>
+
+      <nav class="navbar" aria-label="Ana menü">
+        <a class="active" href="#home">Anasayfa</a>
+        <a href="#about">Hakkında</a>
+        <a href="#menu">Menüler</a>
+        <a href="#products">Ürünler</a>
+        <a href="#review">Yorumlar</a>
+        <a href="#contact">İletişim</a>
+        <a href="#blogs">Bloglar</a>
+      </nav>
+
+      <div class="buttons">
+        <button type="button" id="search-btn" aria-label="Aramayı aç">
+          <i class="fas fa-search"></i>
+        </button>
+        <button type="button" id="cart-btn" aria-label="Sepeti aç">
+          <i class="fas fa-shopping-cart"></i>
+        </button>
+        <button type="button" id="menu-btn" aria-label="Menüyü aç">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <div class="search-form">
+        <input
+          type="text"
+          class="search-input"
+          id="search-box"
+          placeholder="Ara..."
+          aria-label="Ara"
+        />
+        <i class="fas fa-search" aria-hidden="true"></i>
+      </div>
+
+      <div class="cart-items-container" id="cart-items-container">
+        <div
+          class="cart-item"
+          data-name="6'Lı Mini Pizza"
+          data-price="499.90"
+          data-quantity="1"
+        >
+          <i
+            class="fas fa-times"
+            role="button"
+            tabindex="0"
+            aria-label="6'Lı Mini Pizza ürününü sepetten çıkar"
+          ></i>
+          <img src="images/menu-1.png" alt="6'Lı Mini Pizza" />
+          <div class="content">
+            <h3>6'Lı Mini Pizza</h3>
+            <div class="price">499,90 TL</div>
+            <div class="quantity">Adet: <span>1</span></div>
+          </div>
+        </div>
+        <div
+          class="cart-item"
+          data-name="5'Li Mini Burger"
+          data-price="449.90"
+          data-quantity="1"
+        >
+          <i
+            class="fas fa-times"
+            role="button"
+            tabindex="0"
+            aria-label="5'Li Mini Burger ürününü sepetten çıkar"
+          ></i>
+          <img src="images/menu-2.png" alt="5'Li Mini Burger" />
+          <div class="content">
+            <h3>5'Li Mini Burger</h3>
+            <div class="price">449,90 TL</div>
+            <div class="quantity">Adet: <span>1</span></div>
+          </div>
+        </div>
+        <div
+          class="cart-item"
+          data-name="2'Li Karışık Pizza"
+          data-price="399.90"
+          data-quantity="1"
+        >
+          <i
+            class="fas fa-times"
+            role="button"
+            tabindex="0"
+            aria-label="2'Li Karışık Pizza ürününü sepetten çıkar"
+          ></i>
+          <img src="images/menu-3.png" alt="2'Li Karışık Pizza" />
+          <div class="content">
+            <h3>2'Li Karışık Pizza</h3>
+            <div class="price">399,90 TL</div>
+            <div class="quantity">Adet: <span>1</span></div>
+          </div>
+        </div>
+        <div
+          class="cart-item"
+          data-name="3'lü Köfte Burger"
+          data-price="429.90"
+          data-quantity="1"
+        >
+          <i
+            class="fas fa-times"
+            role="button"
+            tabindex="0"
+            aria-label="3'lü Köfte Burger ürününü sepetten çıkar"
+          ></i>
+          <img src="images/menu-4.png" alt="3'lü Köfte Burger" />
+          <div class="content">
+            <h3>3'lü Köfte Burger</h3>
+            <div class="price">429,90 TL</div>
+            <div class="quantity">Adet: <span>1</span></div>
+          </div>
+        </div>
+        <div class="cart-total">
+          <span>Toplam</span>
+          <strong id="cart-total">1.779,60 TL</strong>
+        </div>
+        <a href="#" class="btn" id="checkout-btn">Siparişi Tamamla</a>
+      </div>
+    </header>
+    <!--! baslık bölümü son -->
+
+    <!--! anasayfa bölümü baslangic  -->
+    <section class="home" id="home">
+      <div class="content">
+        <h3>HIZLI TESLİMAT</h3>
+        <p>
+          Taş Fırından Yeni Çıkmış, Bol Malzemeli Ve Sıcacık Pizzalarımız
+          Dakikalar İçinde Kapınızda. En Taze Lezzetleri Hemen Keşfedin!
+        </p>
+        <a href="#menu" class="btn">Sipariş Ver</a>
+      </div>
+    </section>
+    <!--! anasayfa bölümü son  -->
+
+    <!--! menu bölümü baslangıc  -->
+    <section class="menu" id="menu">
+      <h1 class="heading">MENÜLER</h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="box-head">
+            <img src="images/menu-1.png" alt="6'lı Mini Pizza" />
+            <span class="menu-category">pizza</span>
+            <h3>6'Lı Mini Pizza</h3>
+            <div class="price">499,90 TL <span>599,90 TL</span></div>
+          </div>
+          <div class="box-bottom">
+            <button
+              type="button"
+              class="btn add-to-cart"
+              data-name="6'Lı Mini Pizza"
+              data-price="499.90"
+              data-image="images/menu-1.png"
+            >
+              Sepete Ekle
+            </button>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="images/menu-2.png" alt="5'li Mini Burger" />
+            <span class="menu-category">burger</span>
+            <h3>5'Li Mini Burger</h3>
+            <div class="price">449,90 TL <span>529,90 TL</span></div>
+          </div>
+          <div class="box-bottom">
+            <button
+              type="button"
+              class="btn add-to-cart"
+              data-name="5'Li Mini Burger"
+              data-price="449.90"
+              data-image="images/menu-2.png"
+            >
+              Sepete Ekle
+            </button>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="images/menu-3.png" alt="2'li Karışık Pizza" />
+            <span class="menu-category">pizza</span>
+            <h3>2'Li Karışık Pizza</h3>
+            <div class="price">399,90 TL <span>479,90 TL</span></div>
+          </div>
+          <div class="box-bottom">
+            <button
+              type="button"
+              class="btn add-to-cart"
+              data-name="2'Li Karışık Pizza"
+              data-price="399.90"
+              data-image="images/menu-3.png"
+            >
+              Sepete Ekle
+            </button>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="images/menu-4.png" alt="3'lü Köfte Burger" />
+            <span class="menu-category">burger</span>
+            <h3>3'lü Köfte Burger</h3>
+            <div class="price">429,90 TL <span>519,90 TL</span></div>
+          </div>
+          <div class="box-bottom">
+            <button
+              type="button"
+              class="btn add-to-cart"
+              data-name="3'lü Köfte Burger"
+              data-price="429.90"
+              data-image="images/menu-4.png"
+            >
+              Sepete Ekle
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--! menu bölümü son -->
+
+    <!--! ürünlerimiz bölümü baslangıç -->
+    <section class="products" id="products">
+      <h1 class="heading">LEZZETLİ <span>ÜRÜNLERİMİZ</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="box-head">
+            <span class="title">MİNİ BURGER</span>
+            <span class="name">Klasik Burger</span>
+          </div>
+          <div class="image">
+            <img src="images/product-1.png" alt="Klasik Burger" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">399,90 TL</b>
+              <span class="amount">120 gr / 320 Kalori</span>
+            </div>
+            <div class="product-btn">
+              <button
+                type="button"
+                class="add-to-cart"
+                data-name="Klasik Burger"
+                data-price="399.90"
+                data-image="images/product-1.png"
+                aria-label="Klasik Burger sepete ekle"
+              >
+                <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <span class="title">MİNİ BURGER</span>
+            <span class="name">Barbekü Burger</span>
+          </div>
+          <div class="image">
+            <img src="images/product-2.png" alt="Barbekü Burger" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">399,90 TL</b>
+              <span class="amount">110 gr / 300 Kalori</span>
+            </div>
+            <div class="product-btn">
+              <button
+                type="button"
+                class="add-to-cart"
+                data-name="Barbekü Burger"
+                data-price="399.90"
+                data-image="images/product-2.png"
+                aria-label="Barbekü Burger sepete ekle"
+              >
+                <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="box dark-bg">
+          <div class="box-head">
+            <span class="title">ÖZEL BURGER</span>
+            <span class="name">Çift Kat Burger</span>
+          </div>
+          <div class="image">
+            <img src="images/dark-product.jpg" alt="Çift Kat Burger" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">490,90 TL</b>
+              <span class="amount">180 gr / 450 Kalori</span>
+            </div>
+            <div class="product-btn">
+              <button
+                type="button"
+                class="add-to-cart"
+                data-name="Çift Kat Burger"
+                data-price="490.90"
+                data-image="images/dark-product.jpg"
+                aria-label="Çift Kat Burger sepete ekle"
+              >
+                <i class="fas fa-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--! ürünlerimiz bölümü son  -->
+
+    <!--! hakkımızda bölümü başlangıç  -->
+    <section class="about" id="about">
+      <h1 class="heading">HAKKIMIZDA</h1>
+      <div class="row">
+        <div class="image">
+          <img
+            src="images/about.jpg"
+            alt="Taze malzemelerle hazırlanmış burger"
+          />
+        </div>
+        <div class="content">
+          <h3>Burgerlerimizin Gizli Tarifi Nedir?</h3>
+          <p>
+            Kapatan Büfe olarak her siparişi özenle hazırlıyoruz. Burgerlerimizin
+            gizli tarifi; günlük taze gelen malzemeler, özel baharat
+            karışımımız ve ateşte tam kıvamında pişirilen köftelerimizde saklı.
+          </p>
+          <p>
+            Ekmeğimizi her sabah taze olarak pişiriyor, sebzelerimizi günlük
+            olarak seçiyoruz. Soslarımızı ve turşularımızı kendi mutfağımızda
+            hazırlayarak her lokmada aynı lezzeti sunmayı hedefliyoruz.
+          </p>
+          <p>
+            Hızlı ve sıcak teslimat anlayışımızla en sevdiğiniz lezzetleri
+            dakikalar içinde kapınıza getiriyoruz. Kapatan Büfe’de her tabakta
+            samimiyet, her lokmada kalite var.
+          </p>
+          <a href="#contact" class="btn">Daha Fazla Bilgi</a>
+        </div>
+      </div>
+    </section>
+    <!--! hakkımızda bölümü son  -->
+
+    <!--! Yorumlar Bölümü Başlangic  -->
+    <section class="review" id="review">
+      <h1 class="heading">HAKKIMIZDA <span>YORUMLAR</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <img src="images/quote.png" alt="" aria-hidden="true" />
+          <p>
+            Siparişimiz gerçekten çok hızlı geldi, pizzalar hâlâ sıcacıktı.
+            Malzemeler taze, hamuru ise tam istediğim gibi çıtırdı. Artık favori
+            adresimiz burası!
+          </p>
+          <img
+            src="images/avatar-1.png"
+            alt="Ayşe Kaya"
+            class="user"
+          />
+          <h3>Ayşe Kaya</h3>
+          <div class="stars" aria-label="5 üzerinden 4.5 yıldız">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+        </div>
+        <div class="box">
+          <img src="images/quote.png" alt="" aria-hidden="true" />
+          <p>
+            Barbekü Burger tek kelimeyle harika. Köftesi sulu, ekmeği taze ve
+            sos dengesi çok iyiydi. Paketleme de oldukça özenliydi, gönül
+            rahatlığıyla tavsiye ederim.
+          </p>
+          <img
+            src="images/avatar-2.png"
+            alt="Mehmet Demir"
+            class="user"
+          />
+          <h3>Mehmet Demir</h3>
+          <div class="stars" aria-label="5 üzerinden 4.5 yıldız">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+        </div>
+        <div class="box">
+          <img src="images/quote.png" alt="" aria-hidden="true" />
+          <p>
+            Ailecek sık sık sipariş veriyoruz. Her seferinde sıcak ve eksiksiz
+            teslimat, her lokmada aynı güzel lezzet. İlgi ve hız için ayrıca
+            teşekkürler.
+          </p>
+          <img
+            src="images/avatar-3.png"
+            alt="Zeynep Çelik"
+            class="user"
+          />
+          <h3>Zeynep Çelik</h3>
+          <div class="stars" aria-label="5 üzerinden 4.5 yıldız">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--! Yorumlar bölümü son  -->
+
+    <!--! iletişim bölümü başlangic  -->
+    <section class="contact" id="contact">
+      <h1 class="heading">İLETİŞİM</h1>
+      <div class="row">
+        <iframe
+          class="map"
+          title="Kapatan Büfe konum haritası"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12037.852231349814!2d28.985091699999998!3d41.03700175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab7650656bd63%3A0x8ca058b28c20b6c3!2zVGFrc2ltIE1leWRhbsSxLCBHw7xtw7zFn3N1eXUsIDM0NDM1IEJleW_En2x1L8Swc3RhbmJ1bA!5e0!3m2!1str!2str!4v1652655842555!5m2!1str!2str"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <form id="contact-form">
+          <h3>BİZE ULAŞIN</h3>
+          <div class="inputBox">
+            <i class="fas fa-user"></i>
+            <input
+              type="text"
+              name="name"
+              placeholder="Adınız Soyadınız"
+              autocomplete="name"
+              required
+            />
+          </div>
+          <div class="inputBox">
+            <i class="fas fa-envelope"></i>
+            <input
+              type="email"
+              name="email"
+              placeholder="E-posta Adresiniz"
+              autocomplete="email"
+              required
+            />
+          </div>
+          <div class="inputBox">
+            <i class="fas fa-phone"></i>
+            <input
+              type="tel"
+              name="phone"
+              placeholder="Telefon Numaranız"
+              autocomplete="tel"
+              required
+            />
+          </div>
+          <input type="submit" class="btn" value="Mesaj Gönder" />
+        </form>
+      </div>
+    </section>
+    <!--! iletişim bölümü son  -->
+
+    <!--! blogs bölümü baslangıç  -->
+    <section class="blogs" id="blogs">
+      <h1 class="heading">BLOG <span>YAZILARI</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="image">
+            <img src="images/blog-1.jpg" alt="Burger ve patates" />
+          </div>
+          <div class="content">
+            <a href="#blogs" class="title">Evde Mükemmel Burger Nasıl Yapılır?</a>
+            <span>Yönetici tarafından / 10 Mayıs 2026</span>
+            <p>
+              Doğru eti seçmekten ekmeği taş fırında ısıtmaya kadar, evinizde
+              restoran kalitesinde burger hazırlamanın püf noktalarını keşfedin.
+            </p>
+            <a href="#blogs" class="btn">Devamını Oku</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="image">
+            <img src="images/blog-2.jpg" alt="Burger menüsü" />
+          </div>
+          <div class="content">
+            <a href="#blogs" class="title">Burgerin Yanına Hangi Lezzetler Yakışır?</a>
+            <span>Yönetici tarafından / 18 Mayıs 2026</span>
+            <p>
+              Çıtır patatesten ev yapımı sosa kadar, burger menünüzü daha da
+              lezzetli hâle getirecek eşlikçileri sizin için derledik.
+            </p>
+            <a href="#blogs" class="btn">Devamını Oku</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="image">
+            <img src="images/blog-3.jpg" alt="Taze burger malzemeleri" />
+          </div>
+          <div class="content">
+            <a href="#blogs" class="title">Taze Malzemenin Lezzete Katkısı Nedir?</a>
+            <span>Yönetici tarafından / 26 Mayıs 2026</span>
+            <p>
+              Lezzetin en önemli sırrı taze malzemedir. Mevsiminde seçilen
+              sebzelerin ve günlük etin burgerinize kattığı farkı öğrenin.
+            </p>
+            <a href="#blogs" class="btn">Devamını Oku</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--! blogs bölümü son -->
+
+    <!--! footer bölümü baslangıç  -->
+    <section class="footer">
+      <div class="search">
+        <input
+          type="text"
+          class="search-input"
+          id="footer-search-box"
+          placeholder="Ara..."
+          aria-label="Sitede ara"
+        />
+        <button type="button" class="btn btn-primary" id="footer-search-btn">
+          Ara
+        </button>
+      </div>
+
+      <div class="share">
+        <a
+          href="https://www.facebook.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="fab fa-facebook"
+          aria-label="Facebook"
+        ></a>
+        <a
+          href="https://twitter.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="fab fa-twitter"
+          aria-label="Twitter"
+        ></a>
+        <a
+          href="https://www.instagram.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="fab fa-instagram"
+          aria-label="Instagram"
+        ></a>
+        <a
+          href="https://www.linkedin.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="fab fa-linkedin"
+          aria-label="LinkedIn"
+        ></a>
+        <a
+          href="https://www.pinterest.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="fab fa-pinterest"
+          aria-label="Pinterest"
+        ></a>
+      </div>
+
+      <div class="links">
+        <a href="#home" class="active">Anasayfa</a>
+        <a href="#about">Hakkında</a>
+        <a href="#menu">Menüler</a>
+        <a href="#products">Ürünler</a>
+        <a href="#review">Yorumlar</a>
+        <a href="#contact">İletişim</a>
+        <a href="#blogs">Bloglar</a>
+      </div>
+
+      <div class="credit">
+        Oluşturan: <span>Davud Gülsuyu</span> | Tüm Hakları Saklıdır.
+      </div>
+    </section>
+    <!--! footer bölümü son  -->
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
